@@ -124,7 +124,6 @@ Recife não possui hoje um panorama local, detalhado e atualizado sobre mercado 
 |---|---|
 | Front-end | HTML5, CSS3 (`css/estilo.css`), JavaScript puro (`js/app.js`) |
 | Gráficos | [Chart.js 4.4.1](https://www.chartjs.org/) via CDN (`js/graficos.js`) |
-| Fontes | Google Fonts — Inter e Public Sans |
 | Back-end | PHP 7.4+ (sem framework, organizado em `includes/`), PDO |
 | Banco de dados | MySQL 8.0 (InnoDB, `utf8mb4`) |
 | Ambiente local | Docker Compose (nginx, PHP-FPM, MySQL e phpMyAdmin) ou XAMPP |
