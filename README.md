@@ -268,12 +268,6 @@ bairro,rpa,populacao,periodo,genero,renda_media,empregos_formais,saldo,informali
 Boa Viagem,6,122922,2025 T1,todos,5200,48000,320,18.5,12.4,Serviços,150
 ```
 
-### Produção
-
-Em `config/config.php`, altere `display_errors` para `'0'` antes de publicar.
-
----
-
 ## 10. Configuração de variáveis de ambiente
 
 Atualmente a configuração fica **em constantes no arquivo `config/config.php`**, sem leitura de variáveis de ambiente:
