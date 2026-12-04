@@ -25,7 +25,6 @@
 9. [Instalação, configuração e execução](#9-instalação-configuração-e-execução)
 10. [Configuração de variáveis de ambiente](#10-configuração-de-variáveis-de-ambiente)
 11. [Equipe](#11-equipe)
-12. [Link do sistema publicado](#12-link-do-sistema-publicado)
 
 ---
 
@@ -129,7 +128,6 @@ Recife não possui hoje um panorama local, detalhado e atualizado sobre mercado 
 | Back-end | PHP 7.4+ (sem framework, organizado em `includes/`), PDO |
 | Banco de dados | MySQL 8.0 (InnoDB, `utf8mb4`) |
 | Ambiente local | Docker Compose (nginx, PHP-FPM, MySQL e phpMyAdmin) ou XAMPP |
-| Protótipo inicial | Lovable (protótipo visual, usado como referência de layout) |
 | Gestão e versionamento | Trello e Git/GitHub |
 
 > Python e PostgreSQL chegaram a ser avaliados no início do projeto, mas a versão atual usa **PHP + MySQL**.
