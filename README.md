@@ -291,10 +291,6 @@ Atualmente a configuração fica **em constantes no arquivo `config/config.php`*
 | `BASE_URL` | Caminho da pasta na URL, sem barra final | `/observatorio_recife` |
 | `APP_NOME` | Nome exibido no sistema | `Observatório de Emprego e Renda do Recife` |
 
-> [!WARNING]
-> **Nunca publique no GitHub usuário e senha reais do banco.** Antes do commit, deixe valores genéricos em `config/config.php` (ou mantenha o arquivo fora do repositório com `.gitignore`).
-
----
 
 ## 11. Equipe
 
@@ -307,12 +303,3 @@ Atualmente a configuração fica **em constantes no arquivo `config/config.php`*
 | Nickolas Mac'Hamilton Renaux Alves | 0165153 | Documentação da ideia e requisitos do protótipo |
 | Reinaldo Rodrigues da Silva Neto | 01480460 | Design e layout das telas; criação e estruturação do banco de dados |
 | Larah Helloyse Teles de Freitas | 01606559 | Pesquisa e preparação dos dados de exemplo |
-
-> [!NOTE]
-> Contribuições baseadas na distribuição de tarefas do quadro Trello da equipe; podem ser ajustadas conforme o projeto avança.
-
----
-
-## 12. Link do sistema publicado
-
-> **A definir** — o sistema ainda não foi publicado em ambiente definitivo. Link do ambiente de testes: _preencher quando houver_.
