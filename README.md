@@ -85,7 +85,6 @@ Quem se beneficia: gestores públicos municipais e regionais, pesquisadores e es
 - Back-end: PHP 7.4 ou superior, sem framework, usando PDO.
 - Banco de dados: MySQL 8.0.
 - Ambiente de desenvolvimento: Docker Compose (nginx, PHP-FPM, MySQL e phpMyAdmin) ou XAMPP.
-- Organização do trabalho: Trello e GitHub. O protótipo visual foi feito no Lovable.
 
 No começo avaliamos usar Python e PostgreSQL, mas a versão atual ficou em PHP e MySQL.
 
